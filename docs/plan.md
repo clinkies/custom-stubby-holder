@@ -9,3 +9,5 @@ Review focus: mobile overflow, accessible labels, form required fields, correct 
 - [x] Add product options, process, FAQ, privacy disclosure and direct contacts.
 - [x] Verify HTML links, form contract and mobile/desktop layout.
 - [x] Commit and create GitHub repository; attempt Pages deployment.
+
+Current contact update (2026-12-24): submission forms and FormSubmit have been removed at the user’s request. Direct email and WhatsApp are primary; a fixed bottom-right contact dock appears on every page. Earlier form implementation details above are historical.

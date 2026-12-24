@@ -7,3 +7,5 @@ Approved: continue proposed structure with Astro, repository-managed blog, 5 pro
 - [x] Generate sitemap, robots and canonical metadata using current deployment base.
 - [x] Verify build, local route links and required contacts; publish built static pages on existing branch.
 Architecture: Astro generates pages into work-build; publish script copies output into repository root for existing branch-based Pages deployment (OAuth lacks workflow scope). Markdown stays in content/blog. Home source stays in site/home.html. Keep stable URLs.
+
+Current contact update (2026-12-24): submission forms and FormSubmit have been removed at the user’s request. Direct email and WhatsApp are primary; a fixed bottom-right contact dock appears on every page. Earlier form implementation details above are historical.

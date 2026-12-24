@@ -9,7 +9,7 @@ order: 5
 ---
 A good artwork file makes it easier to discuss the result you want. Start with the best original logo you have, explain where it should appear and confirm the print requirements for your chosen sleeve before production.
 
-Our inquiry form accepts JPG, PNG and PDF files, with a combined upload limit of 10 MB. If your original artwork is in another format, email us to arrange how to share it rather than converting it into a low-quality screenshot.
+Email your original logo or artwork to clinkies5@gmail.com, or start a WhatsApp chat to discuss the best way to share it. If your file is large or in a specialist design format, ask how to send the original rather than converting it into a low-quality screenshot.
 
 ## Send original artwork when possible
 
