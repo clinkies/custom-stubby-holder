@@ -14,7 +14,8 @@ Uses Astro 7.5.3 and Node 22.23.4+. A project-local Node 22.23.4 runtime is inst
 - Blog posts: `content/blog/*.md`. Frontmatter requires title, description, category, image asset suffix, minutes, published (YYYY-MM-DD) and order. Add a new Markdown file and rebuild; routes and sitemap are generated automatically.
 - Products: `src/data/products.js`.
 - Shared layout: `src/layouts/Layout.astro`.
-- Styling: `styles.css`, `editorial.css`.
+- Styling: `styles.css`, `editorial.css`, `ui-refinements.css`.
+- Fine-line CTA arrows: `scripts/ui-icons.mjs`, applied to generated HTML by the publishing script. Contact channel SVGs live in site/contact-card.html.
 - Deployment base and domain: `astro.config.mjs`; base URLs also appear in templates and publishing script. Update consistently before using a custom domain.
 - Root `assets/` contains supplied product photos. Sources recorded in docs/image-sources.md.
 

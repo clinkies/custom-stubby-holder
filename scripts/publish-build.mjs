@@ -1,4 +1,7 @@
 import {cp,mkdir,writeFile,readFile,readdir} from 'node:fs/promises';
+import {polishArrows} from './ui-icons.mjs';
+async function refine(dir) { for (const item of await readdir(dir,{withFileTypes:true})) { const path=dir+'/'+item.name; if(item.isDirectory()) await refine(path); else if(item.name.endsWith('.html')) await writeFile(path,polishArrows(await readFile(path,'utf8'))); } }
+await refine('work-build');
 await cp('work-build','.',{recursive:true});
 await writeFile('.nojekyll','');
 const base='https://clinkies.github.io/custom-stubby-holder/';

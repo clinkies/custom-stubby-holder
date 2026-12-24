@@ -3,7 +3,7 @@ import home from '../../site/home.html?raw';
 import contactCard from '../../site/contact-card.html?raw';
 import contactDock from '../../site/contact-dock.html?raw';
 let html=home.replace('<!-- CONTACT_CARD -->',contactCard).replace('<!-- CONTACT_DOCK -->',contactDock);
-html=html.replace('<link rel="stylesheet" href="styles.css?v=2">','<link rel="stylesheet" href="/custom-stubby-holder/styles.css?v=5"><link rel="stylesheet" href="/custom-stubby-holder/editorial.css?v=1"><link rel="canonical" href="https://clinkies.github.io/custom-stubby-holder/">');
+html=html.replace('<link rel="stylesheet" href="styles.css?v=2">','<link rel="stylesheet" href="/custom-stubby-holder/styles.css?v=5"><link rel="stylesheet" href="/custom-stubby-holder/editorial.css?v=1"><link rel="stylesheet" href="/custom-stubby-holder/ui-refinements.css?v=1"><link rel="canonical" href="https://clinkies.github.io/custom-stubby-holder/">');
 html=html.replace('<a href="#collection">The coolers</a><a href="#how">How it works</a><a href="#faq">FAQs</a>','<a href="/custom-stubby-holder/products/">The coolers</a><a href="/custom-stubby-holder/blog/">Journal</a><a href="/custom-stubby-holder/quote/">Get a quote</a>');
 const slugs=['zippered-bottle-coolers','slim-can-coolers','standard-can-coolers','singlet-stubby-holders','jersey-can-coolers'];let i=0;
 html=html.replaceAll('<a href="#quote">Request this style ↗</a>',()=>`<a href="/custom-stubby-holder/products/${slugs[i++]}/">Explore this style ↗</a>`);
