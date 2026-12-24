@@ -19,8 +19,8 @@ Uses Astro 7.5.3 and Node 22.23.4+. A project-local Node 22.23.4 runtime is inst
 - Root `assets/` contains supplied product photos. Sources recorded in docs/image-sources.md.
 
 ## Quote service
-Both forms POST to https://formsubmit.co/rachelgan533@gmail.com. CAPTCHA remains enabled. First submission requires the mailbox owner to click the FormSubmit activation email. After activation, send a second test and verify actual receipt. Delivery has not been independently confirmed. FormSubmit handles confirmation/errors on its page; direct email and WhatsApp are independent contact options.
-Email: rachelgan533@gmail.com. WhatsApp: https://wa.me/8618982830537.
+Both forms POST to https://formsubmit.co/clinkies5@gmail.com. CAPTCHA remains enabled. First submission requires the mailbox owner to click the FormSubmit activation email. After activation, send a second test and verify actual receipt. Delivery has not been independently confirmed. FormSubmit handles confirmation/errors on its page; direct email and WhatsApp are independent contact options.
+Email: clinkies5@gmail.com. WhatsApp: https://wa.me/8614781848245.
 
 ## Content limitations
 Stubby Studio is a provisional display brand. Photos were included at the user's direction from The Cheers Co.; no independent rights verification claimed. Confirm factory material availability, image permissions and actual specifications. No invented certifications, factory history, reviews or guaranteed delivery times. Range-wide US$0.18 starting price is qualified; exact prices and shipping require a quote. Factory-about and use-case pages are deferred until real supporting details are available.
