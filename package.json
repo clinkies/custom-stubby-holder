@@ -1,0 +1,17 @@
+{
+  "name": "custom-stubby-holder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --host 127.0.0.1",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build && node scripts/publish-build.mjs",
+    "check": "node scripts/check-site.mjs"
+  },
+  "dependencies": {
+    "astro": "7.5.3"
+  },
+  "devDependencies": {
+    "node": "^22.23.4"
+  }
+}

@@ -1,18 +1,29 @@
-# Custom Stubby Holder
-Global English inquiry landing page. Custom stubby holders, koozies and can coolers; China factory direct; from US$0.18/unit; no minimum order.
+# Stubby Studio — custom drink sleeve website
+Astro-generated global inquiry site with a homepage, five product detail pages, product index, six Markdown blog posts, blog index and quote page.
 
-## Contacts
-- Email: rachelgan533@gmail.com
-- WhatsApp: https://wa.me/8618982830537
+## Development and publishing
+Uses Astro 7.5.3 and Node 22.23.4+. A project-local Node 22.23.4 runtime is installed through devDependencies so npm scripts use the supported version without replacing system Node.
+1. `npm ci`
+2. `npm run dev` for local development (URLs use /custom-stubby-holder/).
+3. `npm run build` generates Astro output and copies static deployment files to repository root.
+4. `npm run check` verifies routes, links, contacts and forms.
+5. Commit changed source and generated HTML, then push the `site` branch. GitHub Pages uses branch-based publishing; no workflow token required.
 
-## Preview
-Run `python3 -m http.server 8000` from this directory, then visit http://localhost:8000.
+## Editing
+- Homepage source: `site/home.html` (not generated root index.html).
+- Blog posts: `content/blog/*.md`. Frontmatter requires title, description, category, image asset suffix, minutes, published (YYYY-MM-DD) and order. Add a new Markdown file and rebuild; routes and sitemap are generated automatically.
+- Products: `src/data/products.js`.
+- Shared layout: `src/layouts/Layout.astro`.
+- Styling: `styles.css`, `editorial.css`.
+- Deployment base and domain: `astro.config.mjs`; base URLs also appear in templates and publishing script. Update consistently before using a custom domain.
+- Root `assets/` contains supplied product photos. Sources recorded in docs/image-sources.md.
 
-## Form service — owner action required
-The form POSTs directly to https://formsubmit.co/rachelgan533@gmail.com. No API key is needed. CAPTCHA stays enabled and a honeypot is included. First submit from the published website sends a FormSubmit activation email. The mailbox owner must click that activation link. Then submit a second test and confirm receipt. Until activation and actual receipt are confirmed, do not treat email delivery as verified. File uploads support JPG/PNG/PDF; combined limit 10 MB per FormSubmit documentation. FormSubmit handles submission confirmation and errors on its own page. Email and WhatsApp remain available independently.
+## Quote service
+Both forms POST to https://formsubmit.co/rachelgan533@gmail.com. CAPTCHA remains enabled. First submission requires the mailbox owner to click the FormSubmit activation email. After activation, send a second test and verify actual receipt. Delivery has not been independently confirmed. FormSubmit handles confirmation/errors on its page; direct email and WhatsApp are independent contact options.
+Email: rachelgan533@gmail.com. WhatsApp: https://wa.me/8618982830537.
 
-## Deployment
-The `site` branch is the default release branch. GitHub Pages deploys the repository root from the `site` branch. A production-only copy is also generated in `public/`. Root index.html/styles.css are editable source; run `python3 build.py` before committing changes. The generated directory intentionally excludes internal documentation.
+## Content limitations
+Stubby Studio is a provisional display brand. Photos were included at the user's direction from The Cheers Co.; no independent rights verification claimed. Confirm factory material availability, image permissions and actual specifications. No invented certifications, factory history, reviews or guaranteed delivery times. Range-wide US$0.18 starting price is qualified; exact prices and shipping require a quote. Factory-about and use-case pages are deferred until real supporting details are available.
 
-## Content notes
-“Stubby Studio” is a provisional display name; replace with your approved business brand before paid promotion. Product photos and five category types were supplied by reference to The Cheers Co. at the user’s explicit direction; see docs/image-sources.md. Confirm usage rights and actual factory specifications before paid promotion. No delivery dates, certifications or testimonials are claimed. Price is qualified and shipping quoted separately. Global English copy does not imply every shipping destination is supported. Add an owned domain and canonical/sitemap after the domain is chosen. Review product/material availability before launch.
+## Build dependency audit
+The build succeeds and deployment consists only of static HTML/CSS/images. npm audit currently reports 5 transitive build-tool advisories (3 moderate, 2 high), through the SVG optimization dependency tree. No server or image optimization endpoint is deployed. Track upstream fixes; do not run the suggested forced downgrade automatically.

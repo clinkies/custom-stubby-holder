@@ -1,0 +1,10 @@
+---
+import home from '../../site/home.html?raw';
+let html=home;
+html=html.replace('<link rel="stylesheet" href="styles.css?v=2">','<link rel="stylesheet" href="/custom-stubby-holder/styles.css?v=3"><link rel="stylesheet" href="/custom-stubby-holder/editorial.css?v=1"><link rel="canonical" href="https://clinkies.github.io/custom-stubby-holder/">');
+html=html.replace('<a href="#collection">The coolers</a><a href="#how">How it works</a><a href="#faq">FAQs</a>','<a href="/custom-stubby-holder/products/">The coolers</a><a href="/custom-stubby-holder/blog/">Journal</a><a href="/custom-stubby-holder/quote/">Get a quote</a>');
+const slugs=['zippered-bottle-coolers','slim-can-coolers','standard-can-coolers','singlet-stubby-holders','jersey-can-coolers'];let i=0;
+html=html.replaceAll('<a href="#quote">Request this style ↗</a>',()=>`<a href="/custom-stubby-holder/products/${slugs[i++]}/">Explore this style ↗</a>`);
+html=html.replace('<section class="closing shell">','<section class="section shell journal-promo"><div class="eyebrow">THE STUBBY JOURNAL</div><h2>A better brief. A better cooler.</h2><p>Practical guides to can sizes, materials, printing and ordering from a factory.</p><a class="button" href="/custom-stubby-holder/blog/">Explore the guides ↗</a></section><section class="closing shell">');
+---
+<Fragment set:html={html}/>
