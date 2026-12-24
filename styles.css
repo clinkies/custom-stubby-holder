@@ -6,3 +6,5 @@
 .photo-scene{border-radius:8px;height:290px;background:#e4e8dc;display:grid;place-items:center}.photo-scene img{height:260px;width:100%;object-fit:contain;padding:7px 30px 22px}.photo-scene:after{display:none}.product-tile img{height:220px;width:100%;object-fit:contain;padding:12px 20px 20px}.collection-note{font-size:10px;line-height:1.7;color:#647062;margin:25px 0 0}.product-grid{row-gap:38px}.product-grid article{min-width:0}@media(max-width:760px){.photo-scene{height:300px}.photo-scene img{height:280px}.product-tile img{height:245px}}
 
 .hero-copy{min-width:0}.photo-scene img,.product-tile img{max-width:100%}
+
+.submit-status{font-size:12px;line-height:1.7;color:#315446;background:#e8eee1;border-radius:4px;padding:12px;margin:12px 0}.submit-status:empty{display:none}button:disabled{cursor:wait;opacity:.72}button:disabled:hover{background:var(--accent)}

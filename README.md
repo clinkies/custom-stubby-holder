@@ -19,7 +19,7 @@ Uses Astro 7.5.3 and Node 22.23.4+. A project-local Node 22.23.4 runtime is inst
 - Root `assets/` contains supplied product photos. Sources recorded in docs/image-sources.md.
 
 ## Quote service
-Both forms POST to https://formsubmit.co/clinkies5@gmail.com. CAPTCHA remains enabled. First submission requires the mailbox owner to click the FormSubmit activation email. After activation, send a second test and verify actual receipt. Delivery has not been independently confirmed. FormSubmit handles confirmation/errors on its page; direct email and WhatsApp are independent contact options.
+Both forms POST to https://formsubmit.co/clinkies5@gmail.com. CAPTCHA remains enabled. First submission requires the mailbox owner to click the FormSubmit activation email. After activation, send a second test and verify actual receipt. Delivery has not been independently confirmed. The submit button shows immediate progress, prevents duplicate clicks, and displays slow-submission guidance after 15 seconds. FormSubmit handles verification and errors on its page and redirects to /thanks/ after successful processing; this is not proof of inbox delivery. The confirmation page is excluded from the sitemap and marked noindex. direct email and WhatsApp are independent contact options.
 Email: clinkies5@gmail.com. WhatsApp: https://wa.me/8614781848245.
 
 ## Content limitations
